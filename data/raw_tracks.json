@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "track": {
+        "id": "5e9TFTbltYBg2xThimr0rU",
+        "name": "The Chain - 2004 Remaster",
+        "artists": [{"name": "Fleetwood Mac"}],
+        "album": {"name": "Rumours (Super Deluxe)"},
+        "popularity": 83,
+        "duration_ms": 270213
+      },
+      "played_at": "2024-01-21T10:00:00.000Z"
+    },
+    {
+      "track": {
+        "id": "0ofHAoxe9vBkTCp2UQIavz",
+        "name": "Dreams - 2004 Remaster",
+        "artists": [{"name": "Fleetwood Mac"}],
+        "album": {"name": "Rumours"},
+        "popularity": 88,
+        "duration_ms": 257800
+      }
+    }
+  ]
+}

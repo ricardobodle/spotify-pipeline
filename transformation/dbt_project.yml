@@ -1,0 +1,16 @@
+name: 'spotify_transformation'
+version: '1.0.0'
+config-version: 2
+
+profile: 'spotify_transformation'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+models:
+  spotify_transformation:
+    # Materialize tables as 'views' (virtual tables) by default
+    +materialized: view

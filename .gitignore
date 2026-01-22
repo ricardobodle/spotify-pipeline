@@ -1,0 +1,21 @@
+# Ignore the Virtual Environment (Thousands of files)
+.venv/
+venv/
+env/
+
+# Ignore Local Database files
+*.db
+*.db-wal
+*.db-shm
+
+# Ignore Airflow Logs and Configs containing local paths
+logs/
+airflow.cfg
+webserver_config.py
+standalone_admin_password.txt
+
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+.idea/
+.DS_Store

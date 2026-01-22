@@ -1,0 +1,7 @@
+spotify_transformation:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "../my_spotify_warehouse.db"
+      threads: 1
